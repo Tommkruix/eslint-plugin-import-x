@@ -1,5 +1,19 @@
 # eslint-plugin-import-x
 
+## 4.20.5
+
+### Patch Changes
+
+- [#701](https://github.com/un-ts/eslint-plugin-import-x/pull/701) [`eb6572f`](https://github.com/un-ts/eslint-plugin-import-x/commit/eb6572f9cd1ea7da6679eaaf39146345da88379f) Thanks [@thekhegay](https://github.com/thekhegay)! - perf: hash each settings, parser options and parser object once per run instead of on every resolve
+
+- [#700](https://github.com/un-ts/eslint-plugin-import-x/pull/700) [`c9d928e`](https://github.com/un-ts/eslint-plugin-import-x/commit/c9d928e11225551267b86eae58b13edeb2250e80) Thanks [@thekhegay](https://github.com/thekhegay)! - perf: load `eslint-import-resolver-node` only when the built-in node resolver can't resolve an import
+
+- [#698](https://github.com/un-ts/eslint-plugin-import-x/pull/698) [`243c0f4`](https://github.com/un-ts/eslint-plugin-import-x/commit/243c0f4003cde22ae9af59aee898d799f37ea892) Thanks [@APX403](https://github.com/APX403)! - fix(no-duplicates): don't merge imports whose query strings differ, since a query such as Vite's `?raw` can make a bundler load something else
+
+- [#699](https://github.com/un-ts/eslint-plugin-import-x/pull/699) [`f4b8590`](https://github.com/un-ts/eslint-plugin-import-x/commit/f4b8590eeb0f5a8da770740df709f456fd1ea03e) Thanks [@thekhegay](https://github.com/thekhegay)! - perf: look up the package path once per linted file instead of once per import
+
+- [#700](https://github.com/un-ts/eslint-plugin-import-x/pull/700) [`c9d928e`](https://github.com/un-ts/eslint-plugin-import-x/commit/c9d928e11225551267b86eae58b13edeb2250e80) Thanks [@thekhegay](https://github.com/thekhegay)! - fix: don't load resolvers disabled with `false` in the `import-x/resolver` setting
+
 ## 4.20.4
 
 ### Patch Changes
